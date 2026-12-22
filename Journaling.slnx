@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="../Credential/Credential.csproj" />
+  <Project Path="../JournalingWpf/JournalingWpf.csproj" Id="db6c2396-8a69-49ca-97c1-1885619394b1" />
+  <Project Path="../SecureIO/SecureIO.csproj" Id="d3b163c1-c3f5-499c-9c68-ce856bfdfabf" />
+  <Project Path="../WpfColorPicker/WpfColorPicker.csproj" Id="8f8f491e-b260-41fa-8bf4-6632acfd1fd3" />
+  <Project Path="../WpfRtfEditor/WpfRtfEditor.csproj" Id="6dfc164c-b329-43f6-97d3-2bcadca910e4" />
+</Solution>
